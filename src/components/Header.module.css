@@ -1,0 +1,132 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--azul-escuro);
+  border-bottom: 4px solid var(--vermelho);
+  box-shadow: 0 4px 16px rgba(0,0,0,0.2);
+  padding: 0.7rem 1.5rem;
+}
+
+.inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.trofeu {
+  font-size: 2rem;
+  filter: drop-shadow(0 0 6px rgba(240,200,74,0.6));
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-4px); }
+}
+
+.titulo {
+  font-family: 'Bebas Neue', cursive;
+  font-size: 1.9rem;
+  letter-spacing: 0.1em;
+  color: var(--dourado-claro);
+  line-height: 1;
+}
+
+.ano {
+  font-size: 0.62rem;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  color: rgba(255,255,255,0.6);
+  text-transform: uppercase;
+}
+
+.progresso {
+  flex: 1;
+  min-width: 180px;
+}
+
+.stats {
+  display: flex;
+  align-items: baseline;
+  gap: 0.3rem;
+  margin-bottom: 0.35rem;
+}
+
+.numero {
+  font-family: 'Bebas Neue', cursive;
+  font-size: 1.7rem;
+  color: var(--dourado-claro);
+  line-height: 1;
+}
+
+.separador { color: rgba(255,255,255,0.4); font-size: 1rem; }
+
+.total {
+  font-family: 'Bebas Neue', cursive;
+  font-size: 1rem;
+  color: rgba(255,255,255,0.6);
+}
+
+.label {
+  font-size: 0.75rem;
+  color: rgba(255,255,255,0.5);
+  margin-left: 0.2rem;
+}
+
+.barraContainer {
+  position: relative;
+  height: 8px;
+  background: rgba(255,255,255,0.15);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.barra {
+  height: 100%;
+  background: linear-gradient(90deg, var(--vermelho), var(--dourado-claro));
+  border-radius: 4px;
+  transition: width 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.porcentagem {
+  position: absolute;
+  right: 4px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 0.6rem;
+  font-weight: 800;
+  color: rgba(255,255,255,0.7);
+}
+
+.resetBtn {
+  background: rgba(255,255,255,0.1);
+  border: 1px solid rgba(255,255,255,0.2);
+  color: rgba(255,255,255,0.7);
+  padding: 0.4rem 0.9rem;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+
+.resetBtn:hover {
+  background: rgba(200,16,46,0.3);
+  border-color: var(--vermelho);
+  color: white;
+}
+
+@media (max-width: 640px) {
+  .inner { gap: 1rem; }
+  .titulo { font-size: 1.4rem; }
+}

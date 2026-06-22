@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Nunito:wght@400;600;700;800;900&family=Barlow+Condensed:wght@700;900&display=swap');
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  /* Paleta Copa 2026 — inspirada no álbum Panini oficial */
+  --vermelho:     #C8102E;
+  --azul-escuro:  #003DA5;
+  --azul-medio:   #1A5FB4;
+  --dourado:      #C9A84C;
+  --dourado-claro:#F0C84A;
+  --verde:        #007A33;
+
+  /* Fundo claro estilo papel */
+  --bg:           #F2EFE7;
+  --bg-card:      #FFFFFF;
+  --bg-card2:     #F8F6F0;
+  --bg-header:    #003DA5;
+
+  --text:         #1a1a2e;
+  --text-muted:   #666680;
+  --border:       #D8D4C8;
+
+  --sombra: 0 2px 8px rgba(0,0,0,0.12);
+  --sombra-lg: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Nunito', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  background-image:
+    radial-gradient(circle at 20% 50%, rgba(200,16,46,0.04) 0%, transparent 50%),
+    radial-gradient(circle at 80% 20%, rgba(0,61,165,0.05) 0%, transparent 50%);
+}
+
+button { cursor: pointer; font-family: inherit; }
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--azul-escuro); border-radius: 3px; }

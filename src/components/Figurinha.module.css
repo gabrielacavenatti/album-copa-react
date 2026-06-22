@@ -1,0 +1,194 @@
+.figurinha {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 2/3;
+  border-radius: 8px;
+  cursor: pointer;
+  overflow: hidden;
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+  display: flex;
+  flex-direction: column;
+  user-select: none;
+  border: 2px solid #D8D4C8;
+  background: #FFFFFF;
+}
+
+/* Vazia */
+.vazia {
+  background: #F0EDE5;
+}
+
+.vazia:hover {
+  transform: translateY(-4px) scale(1.04);
+  box-shadow: 0 8px 20px rgba(0,61,165,0.15);
+  border-color: var(--azul-medio);
+}
+
+/* Colada */
+.colada {
+  background: white;
+  border-color: var(--dourado);
+  box-shadow: 0 3px 12px rgba(201,168,76,0.3);
+}
+
+.colada:hover {
+  transform: translateY(-6px) scale(1.05) rotate(-1deg);
+  box-shadow: 0 10px 24px rgba(201,168,76,0.4);
+}
+
+/* Shimmer */
+.shimmer {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    115deg,
+    transparent 30%,
+    rgba(255,255,255,0.5) 48%,
+    rgba(240,200,74,0.3) 50%,
+    rgba(255,255,255,0.5) 52%,
+    transparent 70%
+  );
+  background-size: 200% 200%;
+  animation: shimmer 2.5s linear infinite;
+  pointer-events: none;
+  z-index: 1;
+}
+
+@keyframes shimmer {
+  0% { background-position: 200% 200%; }
+  100% { background-position: -200% -200%; }
+}
+
+/* Número */
+.numero {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.58rem;
+  font-weight: 900;
+  color: white;
+  z-index: 2;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.3);
+}
+
+/* Foto area */
+.fotoArea {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5rem;
+}
+
+.silhueta {
+  width: 55%;
+  opacity: 0.2;
+}
+
+.silhueta svg { width: 100%; height: 100%; }
+
+/* Avatar colado */
+.avatarColado {
+  position: relative;
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--azul-escuro), var(--vermelho));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid var(--dourado);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+.inicial {
+  font-family: 'Bebas Neue', cursive;
+  font-size: 1.7rem;
+  color: white;
+  line-height: 1;
+}
+
+.checkIcon {
+  position: absolute;
+  bottom: -2px;
+  right: -2px;
+  width: 17px;
+  height: 17px;
+  background: var(--verde);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.6rem;
+  font-weight: 900;
+  color: white;
+  border: 1.5px solid white;
+}
+
+/* Lendário */
+.lendarioIcon {
+  font-size: 2.2rem;
+  animation: pulse 2s ease-in-out infinite;
+  filter: drop-shadow(0 0 8px rgba(201,168,76,0.8));
+}
+
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.12); }
+}
+
+/* Info */
+.info {
+  padding: 0.35rem 0.3rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.2rem;
+  background: white;
+  border-top: 1px solid var(--border);
+}
+
+.posicao {
+  font-size: 0.52rem;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  color: white;
+  padding: 1px 5px;
+  border-radius: 3px;
+}
+
+.nome {
+  font-size: 0.62rem;
+  font-weight: 800;
+  text-align: center;
+  color: var(--text);
+  line-height: 1.2;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  width: 100%;
+}
+
+.vazia .nome { color: var(--text-muted); }
+.vazia .info { background: #F0EDE5; }
+
+/* Badge lendário */
+.lendarioBadge {
+  position: absolute;
+  top: 5px;
+  left: 5px;
+  background: linear-gradient(135deg, var(--dourado), #e6b800);
+  color: #1a1a2e;
+  font-size: 0.42rem;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  padding: 2px 5px;
+  border-radius: 3px;
+  z-index: 2;
+}
